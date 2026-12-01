@@ -289,6 +289,7 @@ Check addresses, tokens, and sites before you click or send. Spot phishing, hone
 | [xAxios AI Rug Checker](https://xaxios.com/terminal/rug-check) | — | Solana rug checker | Checking a Solana token before buying | Free AI rug risk score from 0 to 100 with the evidence shown: launch bundles and snipers, holder quality, the creator's past launches; Solana and Robinhood Chain; free Chrome extension |
 | [Provably Fair Verifier](https://github.com/cryptoplayguide/provably-fair-verifier) | — | Open-source verifier | Checking a crypto game round's seeds | Recomputes HMAC-SHA256 outcomes for Dice, Limbo, Crash, Mines and Plinko drop path in the browser; MIT; no signup |
 | [ChainSift](https://chainsift.org/) | — | Token scanner | Honeypot and contract-rights check before buying | Buy and sell simulated against the token's real pool; buy/sell tax; mint, pause and blacklist rights; upgradeable proxies; liquidity locks; holder concentration; every check is a public page with its date; Ethereum, BNB Chain, Base, Arbitrum, Polygon, Robinhood Chain; free, no signup |
+| [MemesOnCronos](https://www.memesoncronos.com/security/) | — | Token scanner | Honeypot and contract-rights check for Cronos tokens before buying | Buy and sell simulated on the token's main pool; buy/sell tax; owner rights (mint, blacklist, pause, upgradable proxy); liquidity and locks; holders counted on chain; Cronos only; free, no signup |
 
 
 ---
