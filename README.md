@@ -385,6 +385,7 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [DeSweep](https://desweep.app/) | — | Multi-wallet balance checker | Checking hundreds of wallets at once | Balances in 35 networks (EVM, Solana, Bitcoin) and NFTs in 28 by public address, up to 1000 wallets per scan, CSV export; optional collection to one wallet with keys kept in the browser tab; first 5 wallets free, no signup |
 | [Perly App](https://perly.io/app) | — | Portfolio tracker | Bitcoin cost basis and profit from your own buys and sells | Exchange CSV import, manual entries or a watched Bitcoin address or xpub; no wallet connection, seed phrase or API keys; amounts encrypted in the browser; P&L in dollars or bitcoin; yearly PDF report (average cost, FIFO, LIFO); price alerts in the browser or Telegram; 14-day free trial, then $7/mo billed yearly or a one-time seat from $21 |
 | [UpdraftFi](https://www.updraftfi.com/) | — | Net worth tracker | Crypto and traditional assets in one net worth | Bitcoin, Solana and EVM wallets, exchange accounts, DeFi positions with earned yield, stocks, cash and property, daily net worth history, FIRE planning, shared ownership |
+| [DustKit](https://fei36bot.github.io/dustkit/) | — | BSC dust sweeper | Leftover BEP-20 after a CEX delisting or withdrawal | Independent non-custodial tool on BNB Smart Chain; you select tokens and sign exact approvals yourself; default success fee 4%, contract hard cap 5%; not a Binance or CEX official product; BSC-only, cannot handle unmapped non-BSC assets |
 
 
 ---
