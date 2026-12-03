@@ -224,6 +224,7 @@ Trade event outcomes—politics, sports, crypto prices, and macro—with on-chai
 | [Predict.fun](https://cryptotoolsdirectory.com/tools/predict-fun)       | 9.0 /10  | Event market           | BNB Chain                     | Polymarket-style markets, Binance Wallet distribution, on-chain settlement     |
 | [Myriad Markets](https://cryptotoolsdirectory.com/tools/myriad-markets) | 8.9 /10  | Event market           | Sui / Abstract                | Media-native markets, points/rewards style engagement, crypto settlement       |
 | [Lucyd](https://lucyd.trade/)                                          |          | Event market           | Ethereum Sepolia (testnet)    | Bitcoin Up/Down markets 5m to daily on an onchain order book, free API and MCP |
+| [Dissonance.fi](https://dissonance.fi/)                                 |          | Signals & analytics    | Kalshi, Polymarket, Limitless | Cross-venue price-gap signals after fees and depth, free real-time Telegram alerts, API + WebSocket |
 
 ---
 
