@@ -305,6 +305,7 @@ VASP-grade wallet screening, blockchain forensics, sanctions checks, Travel Rule
 | [TRM Labs](https://cryptotoolsdirectory.com/tools/trm-labs)                         | 9.6 /10  | Analytics + AML | Stablecoin and VASP risk           | Strong Solana/TRON/stablecoin attribution, forensics, sanctions screening    |
 | [Crystal Intelligence](https://cryptotoolsdirectory.com/tools/crystal-intelligence) | 9.3 /10  | Analytics + AML | Multi-chain transaction monitoring | High chain coverage, risk scoring, investigation graphs for VASPs            |
 | [FreezeRadar](https://freezeradar.com)                                               | 8.5 /10  | Wallet screening | Freezeable-asset blacklist checks  | Free USDT/USDC/PAXG/XAUt blacklist & sanctions checker, live freeze activity |
+| [XMRList AML Check](https://xmrlist.com/tools/aml-check)                           |          | Wallet screening | Free sanctions and freeze checks   | OFAC SDN, USDT/USDC freeze lists, flagged-address exposure; TRC20/ERC20/BSC/Base, no signup |
 
 ---
 
