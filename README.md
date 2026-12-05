@@ -133,6 +133,7 @@ From liquid staking and lending to yield trading and restaking—compare battle-
 | [Jito](https://cryptotoolsdirectory.com/tools/jito)          | 8.8 /10  | Free  | Liquid staking and MEV | Solana                                                            |
 | [Maple](https://cryptotoolsdirectory.com/tools/maple)        | 8.9 /10  | Free  | Institutional lending  | Ethereum, Solana                                                  |
 | [VaultVision](https://vaultvision.tech/vaults/scanner) | 8.6 /10  | Free  | Vault analytics        | Hyperliquid                                                       |
+| [Arb-Inc All-in-Dex](https://arbitrage-inc.exchange/) | — | 0.5% swap fee | DEX aggregator, limit orders, and cross-chain bridge | BNB Smart Chain (bridge: EVM & Solana) |
 
 ---
 
