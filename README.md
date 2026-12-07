@@ -389,6 +389,7 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [Perly App](https://perly.io/app) | — | Portfolio tracker | Bitcoin cost basis and profit from your own buys and sells | Exchange CSV import, manual entries or a watched Bitcoin address or xpub; no wallet connection, seed phrase or API keys; amounts encrypted in the browser; P&L in dollars or bitcoin; yearly PDF report (average cost, FIFO, LIFO); price alerts in the browser or Telegram; 14-day free trial, then $7/mo billed yearly or a one-time seat from $21 |
 | [UpdraftFi](https://www.updraftfi.com/) | — | Net worth tracker | Crypto and traditional assets in one net worth | Bitcoin, Solana and EVM wallets, exchange accounts, DeFi positions with earned yield, stocks, cash and property, daily net worth history, FIRE planning, shared ownership |
 | [CryptoTrueCost](https://cryptotruecost.com/) |  | Exchange-cost comparison | Finding the cheapest exchange to buy crypto in your country | Total cost per purchase (spread, trading, deposit and withdrawal fees) for 21 coins, refreshed daily from public order books; free, no signup; some exchange links are affiliate links, ranking unaffected |
+| [Dust Sweeper](https://solwhalelabs.com/dust-sweeper/) | — | Wallet cleanup | Getting back SOL locked in empty Solana token accounts | Lists the empty token accounts in a Solana wallet and closes the ones you choose; every transaction is test-run before your wallet asks you to sign; Solana only. A 5% service fee is taken from recovered SOL, shown before you sign. |
 
 ---
 
