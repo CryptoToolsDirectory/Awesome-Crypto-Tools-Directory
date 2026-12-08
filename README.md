@@ -60,7 +60,7 @@ No spam, just useful updates. Subscribe for updates on new tools and listings.
 - [📈 On-Chain & Market Analytics](#-on-chain--market-analytics)
 - [💹 Market Data & Portfolios](#-crypto-market-data-prices--portfolios)
 - [⛏️ Mining Tools](#-crypto-mining-tools)
-- [🧑‍💻 Developer APIs & RPC & Data](#-developer-apis--rpc--data)
+- [🧑‍💻 Developers APIs & RPC & Data](#-developers-apis--rpc--data)
 - [🏅 Certifications](#-blockchain--crypto-certifications)
 - [🔐 Privacy & Security](#-privacy--security)
 - [📖 Crypto Dictionary](#-crypto-dictionary-kyt-vasp-defi--more)
