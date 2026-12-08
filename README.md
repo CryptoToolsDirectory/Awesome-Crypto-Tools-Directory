@@ -48,7 +48,7 @@ No spam, just useful updates. Subscribe for updates on new tools and listings.
 - [👛 Crypto Wallets](#-crypto-wallets-hot-cold--multisig)
 - [🧩 Browser Extensions](#-browser-extensions-for-crypto-security)
 - [📰 Crypto News & Media](#-crypto-news--media)
-- [🖼️ NFT Marketplaces](#-nft-marketplaces--tools)
+- [🖼️ NFT Marketplaces & Tools](#-nft-marketplaces--tools)
 - [🔮 Prediction Markets](#-crypto-prediction-markets)
 - [📚 Learning Resources](#-crypto-learning-resources--roadmap)
 - [🔍 Blockchain Explorers](#-blockchain-explorers)
