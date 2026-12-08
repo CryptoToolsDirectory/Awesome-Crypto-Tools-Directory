@@ -432,7 +432,7 @@ Credentials that signal real literacy—blockchain fundamentals, compliance, and
 
 ---
 
-## 🔐 Privacy and Security
+## 🔐 Privacy & Security
 
 VPNs, privacy wallets, coinjoin, and shielded transfers.
 
