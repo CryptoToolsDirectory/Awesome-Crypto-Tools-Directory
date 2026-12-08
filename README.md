@@ -62,6 +62,7 @@ No spam, just useful updates. Subscribe for updates on new tools and listings.
 - [⛏️ Mining Tools](#-crypto-mining-tools)
 - [🧑‍💻 Developer APIs](#-developer-apis-rpc--data)
 - [🏅 Certifications](#-blockchain--crypto-certifications)
+- [🔐 Privacy & Security](#-privacy--security)
 - [📖 Crypto Dictionary](#-crypto-dictionary-kyt-vasp-defi--more)
 
 ---
@@ -75,7 +76,7 @@ Want a slot? [Submit your tool](https://cryptotoolsdirectory.com/) on the direct
 | Tool | Score/10 | Type | Best for | Features |
 | ---- | -------- | ---- | -------- | -------- |
 | [PoofBit](https://cryptotoolsdirectory.com/tools/poofbit) | 8.9 | Crash-risk analytics | Checking how deep a coin is in a crash | Daily 11–111 Poof Index for top 250 coins, market Chaos Index, exchange reserve scores, free API & MCP, open methodology |
-| [ARKOSCOPE](https://cryptotoolsdirectory.com/tools/arkoscope) | 9.3 /10 | News | The crypto information network, without the noise | Follow the Feed and project cards in EN, FR, ES, DE and NL |
+| [K1VPN](https://cryptotoolsdirectory.com/tools/k1vpn) | 9.0 /10  | VPN | Privacy-conscious users who want VPN access with anonymous crypto signup and payments in Monero, Bitcoin, or Lightning. | WireGuard, OpenVPN, IKEv2 or VLESS, and try the service with a 48-hour free trial |
 | [MoneyMarket365](https://moneymarket365.com/) | 9.6 /10 | Live market analytics | Crypto + macro overview | Real-time crypto, equity, and commodity prices, AI-ranked news, and prediction markets |
 | [CoinDesk](https://cryptotoolsdirectory.com/tools/coindesk) | 9.7 /10 | News | Markets, policy, industry | Breaking news, Consensus conference, institutional and regulatory coverage |
 
@@ -428,6 +429,16 @@ Credentials that signal real literacy—blockchain fundamentals, compliance, and
 | Certification                                                                           | Score/10 | Type             | Best For                    | Features                                                                                                    |
 | --------------------------------------------------------------------------------------- | -------- | ---------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | [Blockchain Council CBE](https://cryptotoolsdirectory.com/tools/blockchain-council-cbe) | 9.0 /10  | Broad blockchain | Career-oriented credentials | Certified Blockchain Expert and specialty tracks; params: online exam, self-paced study, ~$49–$699 programs |
+
+---
+
+## 🏅 Privacy and Security
+
+VPNs, privacy wallets, coinjoin, and shielded transfers.
+
+| Certification                                                                           | Score/10 | Type             | Best For                    | Features                                                                                                    |
+| --------------------------------------------------------------------------------------- | -------- | ---------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| [K1VPN](https://cryptotoolsdirectory.com/tools/k1vpn) | 9.0 /10  | VPN | Privacy-conscious users who want VPN access with anonymous crypto signup and payments in Monero, Bitcoin, or Lightning. | WireGuard, OpenVPN, IKEv2 or VLESS, and try the service with a 48-hour free trial |
 
 ---
 
