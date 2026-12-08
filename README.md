@@ -60,7 +60,7 @@ No spam, just useful updates. Subscribe for updates on new tools and listings.
 - [📈 On-Chain & Market Analytics](#-on-chain--market-analytics)
 - [💹 Market Data & Portfolios](#-crypto-market-data-prices--portfolios)
 - [⛏️ Mining Tools](#-crypto-mining-tools)
-- [🧑‍💻 Developer APIs](#-developer-apis-rpc--data)
+- [🧑‍💻 Developer APIs & RPC & Data](#-developer-apis--rpc--data)
 - [🏅 Certifications](#-blockchain--crypto-certifications)
 - [🔐 Privacy & Security](#-privacy--security)
 - [📖 Crypto Dictionary](#-crypto-dictionary-kyt-vasp-defi--more)
@@ -407,7 +407,7 @@ Mining OS, profitability calculators, and fleet tools for GPU/ASIC operators—c
 
 ---
 
-## 🧑‍💻 Developer APIs: RPC & Data
+## 🧑‍💻 Developer APIs & RPC & Data
 
 Ship dApps faster with production RPC, IPFS, and indexing APIs—Alchemy, QuickNode, Infura, The Graph, and more.
 
