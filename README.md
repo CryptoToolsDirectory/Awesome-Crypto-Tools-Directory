@@ -77,7 +77,6 @@ Want a slot? [Submit your tool](https://cryptotoolsdirectory.com/) on the direct
 | [PoofBit](https://cryptotoolsdirectory.com/tools/poofbit) | 8.9 | Crash-risk analytics | Checking how deep a coin is in a crash | Daily 11–111 Poof Index for top 250 coins, market Chaos Index, exchange reserve scores, free API & MCP, open methodology |
 | [ARKOSCOPE](https://cryptotoolsdirectory.com/tools/arkoscope) | 9.3 /10 | News | The crypto information network, without the noise | Follow the Feed and project cards in EN, FR, ES, DE and NL |
 | [MoneyMarket365](https://moneymarket365.com/) | 9.6 /10 | Live market analytics | Crypto + macro overview | Real-time crypto, equity, and commodity prices, AI-ranked news, and prediction markets |
-| [Polymarket](https://cryptotoolsdirectory.com/tools/polymarket) | 9.8 /10 | Event market | On-chain prediction markets | Deep crypto-native liquidity, politics/crypto/culture markets, self-custody |
 | [CoinDesk](https://cryptotoolsdirectory.com/tools/coindesk) | 9.7 /10 | News | Markets, policy, industry | Breaking news, Consensus conference, institutional and regulatory coverage |
 
 ---
@@ -253,6 +252,7 @@ Look up any transaction, address, contract, or token. These are the explorers pr
 | [Mempool.space](https://cryptotoolsdirectory.com/tools/mempool-space) | 9.5 /10  | Bitcoin                           | Live mempool visualization, fee estimates, open-source self-hostable explorer |
 | [BscScan](https://cryptotoolsdirectory.com/tools/bscscan)             | 9.4 /10  | BNB Smart Chain                   | BEP-20/BEP-721 tracking, verified contracts, DeFi and PancakeSwap activity    |
 | [Tronscan](https://cryptotoolsdirectory.com/tools/tronscan)           | 9.2 /10  | TRON                              | TRC-20/USDT tracking, resource/energy views, contract and account analytics   |
+| [xrplto](https://xrpl.to/) |  | XRP Ledger | Token prices and charts, holders, DEX and AMM trades, NFTs, accounts, scam flags, free API |
 
 ---
 
@@ -289,6 +289,7 @@ Check addresses, tokens, and sites before you click or send. Spot phishing, hone
 | [xAxios AI Rug Checker](https://xaxios.com/terminal/rug-check) | — | Solana rug checker | Checking a Solana token before buying | Free AI rug risk score from 0 to 100 with the evidence shown: launch bundles and snipers, holder quality, the creator's past launches; Solana and Robinhood Chain; free Chrome extension |
 | [Provably Fair Verifier](https://github.com/cryptoplayguide/provably-fair-verifier) | — | Open-source verifier | Checking a crypto game round's seeds | Recomputes HMAC-SHA256 outcomes for Dice, Limbo, Crash, Mines and Plinko drop path in the browser; MIT; no signup |
 | [ChainSift](https://chainsift.org/) | — | Token scanner | Honeypot and contract-rights check before buying | Buy and sell simulated against the token's real pool; buy/sell tax; mint, pause and blacklist rights; upgradeable proxies; liquidity locks; holder concentration; every check is a public page with its date; Ethereum, BNB Chain, Base, Arbitrum, Polygon, Robinhood Chain; free, no signup |
+| [twtData Crypto KOL Checker](https://twtdata.com/crypto-kol-checker/) | — | X account check | Vetting a crypto influencer (KOL) before paying for a promo | Free; one X handle, ten checks (verification, account age, follow ratio, posting rate, engagement over the last 20 posts, list memberships, profile photo, bio and link, posts with media, locked or open) and a 0–100 score; reads the account, not its audience |
 
 
 ---
@@ -349,9 +350,14 @@ Cycle signals, exchange flows, protocol revenue, and live market context—analy
 | [coinglee](https://coinglee.com/en/) | — | USDT P2P price research | Local fiat-market premiums | P2P advertisement-price observations with benchmark and methodology explanations; quoted advertisements are not guaranteed fills |
 | [TronOrb](https://tronorb.com/) | — | TRON on-chain analytics | USDT-on-TRON fees and TRON ecosystem data | Live USDT transfer cost, dApp TVL and exchange-reserve rankings, USDT blacklist and address checks; free, no sign-up |
 | [Squelch](https://squelchalerts.com/) | — | Market alert bot (Telegram) | Exchange-flow, funding and liquidation alerts | Whale moves and exchange flows, funding-rate extremes, open-interest spikes, liquidation clusters and new listings, each category switchable; 24-hour free trial, then $19/mo |
+| [PerShare](https://pershare.cc) | — | Treasury company analytics | Crypto treasury stock valuation | Per-share BNB/HYPE content for BNC and PURR, mNAV discount/premium spread, and BNCB/HYPE liquidity-pool APY; live market data, free, no sign-up |
+| [Energy Rent Hub](https://www.energyrenthub.com/) | — | TRON energy rental comparison | Finding the cheapest reliable TRON energy rental before a USDT transfer | Live prices of energy flash-rent addresses ranked by on-chain success rate, response speed and real trade price; rankings cannot be bought; 11 languages; free, no sign-up |
+| [WalletWatcher Alerts](https://t.me/WalletWatcherAlertsBot) | — | Wallet alert bot (Telegram) | Following specific wallets | Telegram message when a wallet you follow sends or receives funds (BTC, Ethereum and major EVM chains, Solana incl. SPL tokens), with amount and explorer link; Hyperliquid liquidation-distance alerts (8% and 5%) via /hl; 1 wallet free, Pro €6/mo for up to 20 wallets |
 | [Perly Charts](https://charts.perly.io/) | — | On-chain & market charts | Bitcoin cycle and on-chain indicators | 76 charts: bitcoin price models, MVRV, SOPR, HODL waves, hash ribbons, ETF flows, altcoins, stablecoins and macro; data source named on every chart; 18 languages; free, no sign-in |
 | [Fear & Greed Index Bot](https://top.gg/bot/1125794469829169253) | — | Market sentiment bot (Discord) | Keeping a Discord server aware of crypto market mood | Crypto Fear & Greed Index in the bot's nickname and status, refreshed every 10 minutes; slash commands for today's value, 2–30 day history and a side-by-side check of data sources; free |
+| [Swiftedge](https://swiftedge.uk/) | — | Order flow charts (browser) | Watching the live order book and every trade | Order book heatmap (4 updates a second, 24+ hours of history), every trade as a bubble, footprint chart, CVD, volume profile, TPO and liquidations for BTC, ETH, SOL, XRP, gold, silver, WTI oil and 24/7 US 500/US 100; free JSON API; free, no sign-up; optional paid club |
 | [StrictScore](https://strictscore.com/) |  | Crypto fundamentals ratings | Comparing the fundamentals of a coin | AI-rated 0-100 scores for 970 coins on six pillars, with published sector weights, cited sources and a 1-10 risk score; top 20 free with an account (top 10 without), paid plans Lite, Pro, Enterprise |
+| [Charts](https://chartsgg.com/) |  | Derivatives analytics & charting | Liquidation levels, funding and open interest on one chart | Liquidation heatmap and map, funding rates across exchanges, open interest, long/short ratio, Hyperliquid whale tracker, Pine Script and MQL indicators, Telegram alerts; free plan, paid from $25/mo |
 
 
 ---
@@ -365,7 +371,8 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [CoinMarketCap](https://cryptotoolsdirectory.com/tools/coinmarketcap) | 9.7 /10  | Market data         | Rankings and live prices        | Coin rankings, watchlists, price alerts, market-cap data, news and calendars   |
 | [CoinGecko](https://cryptotoolsdirectory.com/tools/coingecko)         | 9.7 /10  | Market data         | Broad coverage + free portfolio | Deep coin coverage, free portfolio/watchlists, categories, and community data  |
 | [CoinStats](https://cryptotoolsdirectory.com/tools/coinstats)         | 9.5 /10  | Portfolio tracker   | Exchange + wallet dashboards    | Multi-exchange/wallet sync, P&L views, alerts, DeFi and NFT portfolio tracking |
-| [Delta](https://cryptotoolsdirectory.com/tools/delta)                 | 9.3 /10  | Multi-asset tracker | Crypto + traditional assets     | Clean mobile watchlists, stocks/ETFs alongside crypto, exchange API sync       |
+| [Delta](https://cryptotoolsdirectory.com/tools/delta)                 | 9.3 /10  | Multi-asset tracker | Crypto + traditional assets     | Clean mobile watchlists, stocks/ETFs alongside crypto, exchange API sync 
+|[Portfin](https://portfin.app) | – | Multi-asset tracker | Stocks, ETFs, crypto & prediction markets | Free iOS/Android app, Polymarket positions, Hyperliquid perps, watchlists, read-only tracking |
 | [QuantumPools](https://quantumpools.io)                       | —        | LP bookkeeping     | EVM + Solana                  | Multi-chain concentrated-liquidity bookkeeping and Cover Value (fees vs IL vs original deposit) |
 | [n8n Solana Price Alert](https://github.com/DeusAcc/n8n-solana-price-alert) | — | Self-hosted workflow | Telegram price alerts | Free, MIT-licensed n8n workflow; alerts on Telegram when a Solana SPL token price crosses a threshold |
 | [n8n Crypto Price-Level Alerts](https://github.com/cryptoflows/n8n-crypto-price-alerts) | — | Self-hosted workflow | Telegram/Discord price alerts without repeat spam | Free, MIT-licensed n8n workflow; fires once when a level is crossed and re-arms when price crosses back; Binance public data, no API keys |
@@ -376,11 +383,13 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [CoinGree](https://coingree.com/) | — | Exchange-cost research | Trading-fee comparisons | Public fee calculator, exchange comparisons, funding data and events; account tier and current exchange rules determine actual charges |
 | [loweef Crypto Futures Fee Index](https://loweef.io/en/crypto-futures-fee-index/) | 9.4 | Exchange-cost data | Comparing futures taker and maker fees | VIP 0 USDT-margined perpetual taker/maker fees for 8 exchanges with per-row check dates and official fee-page links, effective taker fee after a fee rebate, free CSV; check the exchange for current fees |
 | [DefiLPKit](https://defilpkit.com/) | — | LP risk calculator | Checking a concentrated-liquidity pool before depositing | Fee APR, estimated net yield after impermanent loss and gas, range tester and IL calculator for Uniswap v3, PancakeSwap v3, Aerodrome and Raydium CLMM pools; free, no wallet needed; estimates depend on stated assumptions |
-| [DeSweep](https://desweep.app/) | — | Multi-wallet balance checker | Checking hundreds of wallets at once | Balances in 35 networks (EVM, Solana, Bitcoin) and NFTs in 28 by public address, up to 1000 wallets per scan, CSV export; optional collection to one wallet with keys kept in the browser tab; first 5 wallets free, no signup |
+| [DeSweep](https://desweep.app/) | — | Multi-wallet balance checker | Checking hundreds of wallets at once | Balances in 35 networks (EVM, Solana, Bitcoin) and NFTs in 28 by public address, up to 1000 wallets per scan, CSV export; optional collection to one wallet with keys kept in the browser tab; first 5 wallets free, no signup 
+| [Alerta Chart](https://www.alertachart.com/) | — | Multi-market chart app | Free crypto charts without sign-up | Stocks, forex, commodities, world indices and crypto on one chart; 5,000+ crypto pairs from Binance, Bybit, OKX, Coinbase and Hyperliquid, 17 chart types, 90+ drawing tools, standard indicators (2 per chart on Free) and the AlertaScript strategy tester on the free plan; free estimated liquidation-heatmap and funding-rate pages; stocks, forex and CME futures start on the paid Trader plan
+| [ReturnFee](https://returnfee.com/?utm_source=directory&utm_medium=listing&utm_campaign=cryptotoolsdirectory) | — | Trading-fee cashback | Getting part of trading fees back on OKX, Bitget and Binance | Link your exchange UID once and keep trading as usual; part of the fees you pay comes back to you; free to join, free fee calculator |
 | [Perly App](https://perly.io/app) | — | Portfolio tracker | Bitcoin cost basis and profit from your own buys and sells | Exchange CSV import, manual entries or a watched Bitcoin address or xpub; no wallet connection, seed phrase or API keys; amounts encrypted in the browser; P&L in dollars or bitcoin; yearly PDF report (average cost, FIFO, LIFO); price alerts in the browser or Telegram; 14-day free trial, then $7/mo billed yearly or a one-time seat from $21 |
 | [UpdraftFi](https://www.updraftfi.com/) | — | Net worth tracker | Crypto and traditional assets in one net worth | Bitcoin, Solana and EVM wallets, exchange accounts, DeFi positions with earned yield, stocks, cash and property, daily net worth history, FIRE planning, shared ownership |
 | [18btc](https://18btc.cc) | — | Tools directory | Curated crypto tools + live market boards | Hand-tested market-data, on-chain, DeFi, wallet and security tools with review pages, plus free live boards (stablecoin yields, protocol cash flow, prediction-market odds, token unlock calendar); free, no signup |
-
+| [CryptoTrueCost](https://cryptotruecost.com/) |  | Exchange-cost comparison | Finding the cheapest exchange to buy crypto in your country | Total cost per purchase (spread, trading, deposit and withdrawal fees) for 21 coins, refreshed daily from public order books; free, no signup; some exchange links are affiliate links, ranking unaffected |
 
 ---
 
@@ -408,6 +417,7 @@ Ship dApps faster with production RPC, IPFS, and indexing APIs—Alchemy, QuickN
 | [Infura](https://cryptotoolsdirectory.com/tools/infura)       | 9.5 /10  | Ethereum RPC        | ETH/L2 + IPFS apps          | Mature Consensys RPC/IPFS stack; params: daily request caps, project keys, network endpoints, IPFS gateway |
 | [The Graph](https://cryptotoolsdirectory.com/tools/the-graph) | 9.4 /10  | Indexing protocol   | Subgraph / GraphQL queries  | Decentralized event indexing; params: subgraph schema, query fees, indexing status, network selection      |
 | [Guava Wallet Intelligence](https://www.guavaintel.com/api-reference) | 8.5 /10  | Security & risk API | Token/wallet risk scanning  | Honeypot detection, wallet risk scoring, 31-chain coverage, REST API + MCP server, free tier 10 req/day    |
+| [Siebly](https://siebly.io/) |  | Exchange API SDKs | Node.js / TypeScript apps on CEX and Hyperliquid APIs | MIT SDKs for Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX, Hyperliquid; REST + WebSocket clients, reconnects, TypeScript types; [docs](https://sieblyio.github.io/docs/) |
 
 ---
 
