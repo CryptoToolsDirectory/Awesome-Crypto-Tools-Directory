@@ -391,6 +391,7 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [UpdraftFi](https://www.updraftfi.com/) | — | Net worth tracker | Crypto and traditional assets in one net worth | Bitcoin, Solana and EVM wallets, exchange accounts, DeFi positions with earned yield, stocks, cash and property, daily net worth history, FIRE planning, shared ownership |
 | [18btc](https://18btc.cc) | — | Tools directory | Curated crypto tools + live market boards | Hand-tested market-data, on-chain, DeFi, wallet and security tools with review pages, plus free live boards (stablecoin yields, protocol cash flow, prediction-market odds, token unlock calendar); free, no signup |
 | [CryptoTrueCost](https://cryptotruecost.com/) |  | Exchange-cost comparison | Finding the cheapest exchange to buy crypto in your country | Total cost per purchase (spread, trading, deposit and withdrawal fees) for 21 coins, refreshed daily from public order books; free, no signup; some exchange links are affiliate links, ranking unaffected |
+| [Yield & Card Arb](https://zerobox.fastmesh.dev/app/yield-card-arb) | — | Yield & fee calculator | Comparing live stablecoin savings yield, perp funding rates, and exchange fees | Live Base Aave V3 USDC supply yield, hourly Hyperliquid perpetual funding rates across markets, exchange taker-fee and cashback-card savings estimator; free browser comparator with no sign-up or wallet connection, optional one-time CSV/workbook export packs |
 
 ---
 
