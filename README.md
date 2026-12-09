@@ -291,6 +291,7 @@ Check addresses, tokens, and sites before you click or send. Spot phishing, hone
 | [Provably Fair Verifier](https://github.com/cryptoplayguide/provably-fair-verifier) | — | Open-source verifier | Checking a crypto game round's seeds | Recomputes HMAC-SHA256 outcomes for Dice, Limbo, Crash, Mines and Plinko drop path in the browser; MIT; no signup |
 | [ChainSift](https://chainsift.org/) | — | Token scanner | Honeypot and contract-rights check before buying | Buy and sell simulated against the token's real pool; buy/sell tax; mint, pause and blacklist rights; upgradeable proxies; liquidity locks; holder concentration; every check is a public page with its date; Ethereum, BNB Chain, Base, Arbitrum, Polygon, Robinhood Chain; free, no signup |
 | [twtData Crypto KOL Checker](https://twtdata.com/crypto-kol-checker/) | — | X account check | Vetting a crypto influencer (KOL) before paying for a promo | Free; one X handle, ten checks (verification, account age, follow ratio, posting rate, engagement over the last 20 posts, list memberships, profile photo, bio and link, posts with media, locked or open) and a 0–100 score; reads the account, not its audience |
+| [Check](https://solwhalelabs.com/check/) | — | Address and transaction check | Checking a Solana, Base, Ethereum or Robinhood Chain address or transaction | Named checks, risk points from a published rule table, and a list of what was not checked; HTML or JSON report built in the browser; no wallet connection |
 
 
 ---
