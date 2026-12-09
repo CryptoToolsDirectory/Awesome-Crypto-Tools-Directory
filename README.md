@@ -391,6 +391,8 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [UpdraftFi](https://www.updraftfi.com/) | — | Net worth tracker | Crypto and traditional assets in one net worth | Bitcoin, Solana and EVM wallets, exchange accounts, DeFi positions with earned yield, stocks, cash and property, daily net worth history, FIRE planning, shared ownership |
 | [18btc](https://18btc.cc) | — | Tools directory | Curated crypto tools + live market boards | Hand-tested market-data, on-chain, DeFi, wallet and security tools with review pages, plus free live boards (stablecoin yields, protocol cash flow, prediction-market odds, token unlock calendar); free, no signup |
 | [CryptoTrueCost](https://cryptotruecost.com/) |  | Exchange-cost comparison | Finding the cheapest exchange to buy crypto in your country | Total cost per purchase (spread, trading, deposit and withdrawal fees) for 21 coins, refreshed daily from public order books; free, no signup; some exchange links are affiliate links, ranking unaffected |
+| [Crypto DCA Calculator](https://cryptodcacalc.com/) | — | DCA backtest calculator | "What if I had invested weekly" for 28 coins | Dollar-cost averaging vs lump sum from real weekly closing prices since 2017, price history by year, 120 coin-vs-coin comparisons; free, no signup; past returns are not a forecast |
+| [Crypto Price Alerts Bot](https://crypto-alerts-bot.pages.dev/) | — | Telegram price alerts | Price-level and % move alerts for 500+ USDT pairs | `/alert BTC > 100000` or `/alert SOL 5%`, plus incoming-payment notifications for USDT TRC20 and TON addresses (public address only, no keys); free plan 3 alerts, optional Premium for Telegram Stars |
 
 ---
 
