@@ -320,7 +320,7 @@ Research faster with AI copilots for narratives, portfolio Q&A, cited web answer
 | [CoinStats AI](https://cryptotoolsdirectory.com/tools/coinstats-ai) | 9.1 /10  | Portfolio AI       | Holdings Q&A and tracking | AI agent over portfolio data, price context, alerts, and multi-wallet views    |
 | [ChatGPT](https://cryptotoolsdirectory.com/tools/chatgpt)           | 9.3 /10  | General AI         | Strategy and synthesis    | Broad reasoning, research mode, custom GPTs, and multi-domain crypto workflows |
 | [TraderSpy](https://traderspy.app/)                                 | —        | Market research AI | Futures and smart money   | AI futures alerts, whale positions, position check, MCP for Claude and ChatGPT |
-| [Trade Copilot](https://tradecopilot.app/)                         | —        | Trading journal AI | Reviewing your own trades | Read-only Binance, Bybit, OKX, Coinbase and Hyperliquid; auto journal; each habit by its dollar cost; pre-trade check against your rules |
+| [Trade Copilot](https://tradecopilot.app/)                         | —        | AI trading assistant | Analysis that knows your account | Chat and chart analysis with your live positions, daily brief and setup ideas, pre-trade check against your rules, auto journal with each habit's dollar cost; read-only Binance, Bybit, OKX, Coinbase and Hyperliquid |
 | [Coinpred](https://coinpred.com/) |  | Direction analysis AI | Short-term BTC/ETH direction | AI short-term BTC/ETH direction analysis with probability and confidence, Kronos candle forecasts, and openly tracked signal results. Free daily credits. |
 
 ---
