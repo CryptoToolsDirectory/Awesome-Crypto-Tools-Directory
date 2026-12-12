@@ -322,6 +322,7 @@ Research faster with AI copilots for narratives, portfolio Q&A, cited web answer
 | [TraderSpy](https://traderspy.app/)                                 | —        | Market research AI | Futures and smart money   | AI futures alerts, whale positions, position check, MCP for Claude and ChatGPT |
 | [Trade Copilot](https://tradecopilot.app/)                         | —        | Trading journal AI | Reviewing your own trades | Read-only Binance, Bybit, OKX, Coinbase and Hyperliquid; auto journal; each habit by its dollar cost; pre-trade check against your rules |
 | [Coinpred](https://coinpred.com/) |  | Direction analysis AI | Short-term BTC/ETH direction | AI short-term BTC/ETH direction analysis with probability and confidence, Kronos candle forecasts, and openly tracked signal results. Free daily credits. |
+| [ChordSI](https://chordsi.xyz/) | — | Agent skills for AI | Giving an AI agent crypto checks and data | Web3 Agent Skills for Claude Code and other agents: token safety checks, wallet PnL, smart money, approval and scam checks, swaps your own wallet signs |
 
 ---
 
