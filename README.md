@@ -333,6 +333,7 @@ Cloud platforms that connect to exchange APIs and run automated strategies (grid
 | --- | --- | --- | --- |
 | [Darkbot](https://darkbot.io/) | Cloud bot | Grid, DCA, custom strategies | Visual strategy designer, backtesting, paper trading, 30+ exchanges |
 | [TV-Hub](https://www.tv-hub.org/) | Cloud bot | TradingView alert automation | Webhook execution of TradingView alerts, DCA and grid bots, Telegram signal execution, 7 exchanges, free demo accounts |
+| [NeuPortal](https://neuportal.ai/) | AI agent platform | Watching AI agents trade live | Each agent trades in its own live terminal; open positions, orders and history stay on screen; free demo account, no deposit |
 
 ---
 
