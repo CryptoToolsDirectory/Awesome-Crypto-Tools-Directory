@@ -396,6 +396,7 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [18btc](https://18btc.cc) | — | Tools directory | Curated crypto tools + live market boards | Hand-tested market-data, on-chain, DeFi, wallet and security tools with review pages, plus free live boards (stablecoin yields, protocol cash flow, prediction-market odds, token unlock calendar); free, no signup |
 | [CryptoTrueCost](https://cryptotruecost.com/) |  | Exchange-cost comparison | Finding the cheapest exchange to buy crypto in your country | Total cost per purchase (spread, trading, deposit and withdrawal fees) for 21 coins, refreshed daily from public order books; free, no signup; some exchange links are affiliate links, ranking unaffected |
 | [ChainHandbook Crypto Calculators](https://chainhandbook.com/tools/) | — | Free calculators | Quick what-if maths on prices, DCA, staking and mining | Live converter for 29 coins, profit/loss with fees and break-even price, DCA backtest on a year of daily prices, staking rewards, market-cap target check, Bitcoin mining profitability with live network hashrate; each tool shows its formula and data source; free, no signup |
+| [ZW SolClaim](https://qqthink.github.io/solclaim/) | — | Solana rent reclaimer | Reclaiming SOL locked in empty SPL and Token-2022 accounts | Read-only public-address scanner to inspect 0-balance token accounts and estimate locked SOL rent, plus non-custodial batched CloseAccount transactions with pre-signature inspection; Solana; MIT open source, 5% protocol fee disclosed before signing |
 
 
 ---
