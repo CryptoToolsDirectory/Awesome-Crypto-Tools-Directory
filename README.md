@@ -426,6 +426,7 @@ Ship dApps faster with production RPC, IPFS, and indexing APIs—Alchemy, QuickN
 | [The Graph](https://cryptotoolsdirectory.com/tools/the-graph) | 9.4 /10  | Indexing protocol   | Subgraph / GraphQL queries  | Decentralized event indexing; params: subgraph schema, query fees, indexing status, network selection      |
 | [Guava Wallet Intelligence](https://www.guavaintel.com/api-reference) | 8.5 /10  | Security & risk API | Token/wallet risk scanning  | Honeypot detection, wallet risk scoring, 31-chain coverage, REST API + MCP server, free tier 10 req/day    |
 | [Siebly](https://siebly.io/) |  | Exchange API SDKs | Node.js / TypeScript apps on CEX and Hyperliquid APIs | MIT SDKs for Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX, Hyperliquid; REST + WebSocket clients, reconnects, TypeScript types; [docs](https://sieblyio.github.io/docs/) |
+| [Goat Lighthouse](https://goat-lighthouse.site/) |  | Market News API & MCP | AI-scored crypto news, exchange listing catalysts & PIT archives | 16 x402 USDC endpoints (Base/Solana) + RapidAPI, 15-tool Glama Grade A remote MCP server (/mcp), SSE stream, 1,443+ UTC archive days with SHA-256 Merkle proofs; [docs](https://goat-lighthouse.site/docs) |
 
 ---
 
