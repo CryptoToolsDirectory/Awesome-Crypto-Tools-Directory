@@ -75,10 +75,11 @@ Want a slot? [Submit your tool](https://cryptotoolsdirectory.com/) on the direct
 
 | Tool | Score/10 | Type | Best for | Features |
 | ---- | -------- | ---- | -------- | -------- |
+| [Cryppe](https://cryptotoolsdirectory.com/tools/cryppe) | 9.7 | Live market analytics | Live charts of every crypto coin on one screen | candlestick charts of dozens of coins side by side  |
 | [CoinTrackr](https://cryptotoolsdirectory.com/tools/cointrackr) | 9.1 | Portfolio Tracker | Free crypto portfolio tracker | open-source connectors, no ads, no sign-up, MetaMask and Binance Support  |
 | [K1VPN](https://cryptotoolsdirectory.com/tools/k1vpn) | 9.0 /10  | VPN | Privacy-conscious users who want VPN access with anonymous crypto signup and payments in Monero, Bitcoin, or Lightning. | WireGuard, OpenVPN, IKEv2 or VLESS, and try the service with a 48-hour free trial |
 | [MoneyMarket365](https://moneymarket365.com/) | 9.6 /10 | Live market analytics | Crypto + macro overview | Real-time crypto, equity, and commodity prices, AI-ranked news, and prediction markets |
-| [CoinDesk](https://cryptotoolsdirectory.com/tools/coindesk) | 9.7 /10 | News | Markets, policy, industry | Breaking news, Consensus conference, institutional and regulatory coverage |
+
 
 ---
 
