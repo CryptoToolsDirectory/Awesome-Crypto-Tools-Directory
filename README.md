@@ -297,6 +297,8 @@ Check addresses, tokens, and sites before you click or send. Spot phishing, hone
 | [twtData Crypto KOL Checker](https://twtdata.com/crypto-kol-checker/) | — | X account check | Vetting a crypto influencer (KOL) before paying for a promo | Free; one X handle, ten checks (verification, account age, follow ratio, posting rate, engagement over the last 20 posts, list memberships, profile photo, bio and link, posts with media, locked or open) and a 0–100 score; reads the account, not its audience |
 | [SolDuster](https://solduster.com/) | — | Solana wallet cleaner | Clearing spam airdrops and reclaiming SOL locked as rent | Closes empty SPL Token and Token-2022 accounts; dust and spam tokens are burned only if you choose; withdraws excess rent from accounts you keep; free scan with no wallet connection; non-custodial, you sign every transaction; fee 10% of SOL recovered, 3% above 1 SOL |
 
+| [Lanova AlphaPulse](https://lanovacrypto.com/check/) | — | New-coin safety scanner | Checking a new coin before buying | Free PASS / VETOED / NOT CHECKED verdicts; safety information only, no profit promises |
+
 ---
 
 ## ⚖️ Compliance, Risk & AML (KYT Tools)
