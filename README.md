@@ -367,6 +367,7 @@ Cycle signals, exchange flows, protocol revenue, and live market context—analy
 | [StrictScore](https://strictscore.com/) |  | Crypto fundamentals ratings | Comparing the fundamentals of a coin | AI-rated 0-100 scores for 970 coins on six pillars, with published sector weights, cited sources and a 1-10 risk score; top 20 free with an account (top 10 without), paid plans Lite, Pro, Enterprise |
 | [Perpex](https://perpex.co/) |  | Hyperliquid wallet analytics and trading app | Researching Hyperliquid wallets and large traders | Wallet analytics and whale tracker for Hyperliquid; copy any wallet with your own budget and risk limits; perps, spot, HIP-3 stocks and commodities, HIP-4 outcome markets; self-custodial, agent key can trade but cannot withdraw; iOS, Android and web; builder fee of up to 0.10% |
 | [Charts](https://chartsgg.com/) |  | Derivatives analytics & charting | Liquidation levels, funding and open interest on one chart | Liquidation heatmap and map, funding rates across exchanges, open interest, long/short ratio, Hyperliquid whale tracker, Pine Script and MQL indicators, Telegram alerts; free plan, paid from $25/mo |
+| [KrushBet Crypto Fee Calculator](https://krushbet.com/tools/crypto-fee-calculator/) |  | Crypto withdrawal fee analytics | Comparing withdrawal fees across BTC, ETH, LTC, SOL, and USDT networks | Side-by-side network fee and breakeven calculator (TRC-20, ERC-20, SOL, LTC, BTC), open CC BY 4.0 datasets, MIT math library, embeddable widget; free, no sign-up |
 
 ---
 
