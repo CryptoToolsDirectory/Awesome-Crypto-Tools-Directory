@@ -256,6 +256,7 @@ Look up any transaction, address, contract, or token. These are the explorers pr
 | [BscScan](https://cryptotoolsdirectory.com/tools/bscscan)             | 9.4 /10  | BNB Smart Chain                   | BEP-20/BEP-721 tracking, verified contracts, DeFi and PancakeSwap activity    |
 | [Tronscan](https://cryptotoolsdirectory.com/tools/tronscan)           | 9.2 /10  | TRON                              | TRC-20/USDT tracking, resource/energy views, contract and account analytics   |
 | [xrplto](https://xrpl.to/) |  | XRP Ledger | Token prices and charts, holders, DEX and AMM trades, NFTs, accounts, scam flags, free API |
+| [Blocklattice](https://blocklattice.io/) |  | Nano (XNO) | Account balances and full history, blocks, representatives and voting weight, known-account labels, rich list |
 
 ---
 
