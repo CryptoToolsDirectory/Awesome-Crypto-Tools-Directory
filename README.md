@@ -192,6 +192,7 @@ Stay ahead of Bitcoin, Ethereum, DeFi, and policy moves with the newsrooms and r
 | [Bankless](https://cryptotoolsdirectory.com/tools/bankless)                 | 9.3 /10  | Media           | Ethereum and DeFi            | Daily newsletter, podcasts, Ethereum ecosystem explainers and guides       |
 | [Messari](https://cryptotoolsdirectory.com/tools/messari)                   | 9.4 /10  | Research        | On-chain and sector research | Protocol reports, governance tracking, market intelligence                 |
 | [DL News](https://cryptotoolsdirectory.com/tools/dl-news)                   | 9.1 /10  | News            | Markets and regulation       | Independent reporting on crypto markets, policy, and industry risk         |
+| [Moon Catcher Wire](https://www.mooncatcherwire.com/) |  | News aggregator | Crypto headlines ranked by market impact | Stories from major crypto publishers scored for sentiment and market impact, daily blog, RSS feeds, free MCP server |         |
 
 ---
 
