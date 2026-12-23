@@ -115,6 +115,7 @@ Trade peer-to-peer from your own wallet—no middleman. These leading DEX platfo
 | [Raydium](https://cryptotoolsdirectory.com/tools/raydium-dex)     | 8.80 /10 | $252M        | $2.0B          | 1706        | ❌         | Solana                                                                                                  |
 | [Aerodrome](https://cryptotoolsdirectory.com/tools/aerodrome-dex)   | 8.70 /10 | $216M        | $540M          | 572         | ❌         | Base                                                                                                    |
 | [Orca](https://cryptotoolsdirectory.com/tools/orca-dex)        | 8.70 /10 | $88M         | $517M          | 873         | ❌         | Solana                                                                                                  |
+| [SwapRoute](https://botshelfvampire.github.io/) | — | — | — | — | ❌ | Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, Base, Avalanche |
 
 ---
 
