@@ -439,6 +439,7 @@ Ship dApps faster with production RPC, IPFS, and indexing APIs—Alchemy, QuickN
 | [The Graph](https://cryptotoolsdirectory.com/tools/the-graph) | 9.4 /10  | Indexing protocol   | Subgraph / GraphQL queries  | Decentralized event indexing; params: subgraph schema, query fees, indexing status, network selection      |
 | [Guava Wallet Intelligence](https://www.guavaintel.com/api-reference) | 8.5 /10  | Security & risk API | Token/wallet risk scanning  | Honeypot detection, wallet risk scoring, 31-chain coverage, REST API + MCP server, free tier 10 req/day    |
 | [Siebly](https://siebly.io/) |  | Exchange API SDKs | Node.js / TypeScript apps on CEX and Hyperliquid APIs | MIT SDKs for Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX, Hyperliquid; REST + WebSocket clients, reconnects, TypeScript types; [docs](https://sieblyio.github.io/docs/) |
+| [Which network is this address?](https://chain-intel-x402.netlify.app/address/) | — | Address check API | Checking which chain an address belongs to and catching typos | Free network lookup; full format and checksum check (EIP-55, bech32, base58check) for 10 chain families, 0.05 USDC per call over x402; same site has a [unit converter](https://chain-intel-x402.netlify.app/units/) and a [transaction status check](https://chain-intel-x402.netlify.app/tx-status/) |
 
 ---
 
