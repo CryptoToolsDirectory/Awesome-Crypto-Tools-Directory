@@ -459,6 +459,7 @@ VPNs, privacy wallets, coinjoin, and shielded transfers.
 | Certification                                                                           | Score/10 | Type             | Best For                    | Features                                                                                                    |
 | --------------------------------------------------------------------------------------- | -------- | ---------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | [K1VPN](https://cryptotoolsdirectory.com/tools/k1vpn) | 9.0 /10  | VPN | Privacy-conscious users who want VPN access with anonymous crypto signup and payments in Monero, Bitcoin, or Lightning. | WireGuard, OpenVPN, IKEv2 or VLESS, and try the service with a 48-hour free trial |
+| [Silent.Exchange](https://silent.exchange) |  | Swap service | People who want to swap crypto without creating an account or giving an email. | 1,100+ coins and networks, fixed or floating rate, coins sent to a wallet address you choose, works over Tor (even with JavaScript off) and I2P |
 
 ---
 
