@@ -439,6 +439,7 @@ Ship dApps faster with production RPC, IPFS, and indexing APIs—Alchemy, QuickN
 | [The Graph](https://cryptotoolsdirectory.com/tools/the-graph) | 9.4 /10  | Indexing protocol   | Subgraph / GraphQL queries  | Decentralized event indexing; params: subgraph schema, query fees, indexing status, network selection      |
 | [Guava Wallet Intelligence](https://www.guavaintel.com/api-reference) | 8.5 /10  | Security & risk API | Token/wallet risk scanning  | Honeypot detection, wallet risk scoring, 31-chain coverage, REST API + MCP server, free tier 10 req/day    |
 | [Siebly](https://siebly.io/) |  | Exchange API SDKs | Node.js / TypeScript apps on CEX and Hyperliquid APIs | MIT SDKs for Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX, Hyperliquid; REST + WebSocket clients, reconnects, TypeScript types; [docs](https://sieblyio.github.io/docs/) |
+| [NyxSynth PQC & HTTP 402 Harness](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) |  | Post-quantum crypto & HTTP 402 toolkit | Go developers benchmarking NIST FIPS 203/204 signatures and HTTP 402 machine payments | Zero-dependency Go 1.27 stdlib ML-DSA-65/ML-KEM proof harness (`0.248 ms`, `0 allocs`), `cmd/server` and `cmd/testnet`, TLA+ BFT consensus spec, MIT license ([pkg.go.dev](https://pkg.go.dev/github.com/NyxSynth/nyxsynth-pqc-x402-bench)) |
 
 ---
 
