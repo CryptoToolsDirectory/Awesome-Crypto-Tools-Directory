@@ -343,6 +343,7 @@ Cloud platforms that connect to exchange APIs and run automated strategies (grid
 | --- | --- | --- | --- |
 | [Darkbot](https://darkbot.io/) | Cloud bot | Grid, DCA, custom strategies | Visual strategy designer, backtesting, paper trading, 30+ exchanges |
 | [TV-Hub](https://www.tv-hub.org/) | Cloud bot | TradingView alert automation | Webhook execution of TradingView alerts, DCA and grid bots, Telegram signal execution, 7 exchanges, free demo accounts |
+| [Tridrift](https://tridrift.com/?utm_source=github&utm_medium=awesome&utm_campaign=launch) | Cloud bot | Automated crypto perpetual futures | Three proprietary engines built for bull, bear and sideways markets, 24/7 cloud execution, free paper demo (no API key), non-custodial exchange API keys with withdrawals disabled |
 
 ---
 
