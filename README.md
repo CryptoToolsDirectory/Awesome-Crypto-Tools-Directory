@@ -373,6 +373,7 @@ Cycle signals, exchange flows, protocol revenue, and live market context—analy
 | [Charts](https://chartsgg.com/) |  | Derivatives analytics & charting | Liquidation levels, funding and open interest on one chart | Liquidation heatmap and map, funding rates across exchanges, open interest, long/short ratio, Hyperliquid whale tracker, Pine Script and MQL indicators, Telegram alerts; free plan, paid from $25/mo |
 | [AutoCat](https://autocatsol.com/) | — | Solana AI analytics desk | Free whale, bundle and sniper analytics | 24+ free tools: whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, a strategy backtester, and a $10K paper trading arena; no wallet connect or sign-up |
 | [Post-Quantum Blockchains](https://balance0014.github.io/post-quantum-blockchains/) | — | Post-quantum readiness tracker | Checking whether a chain can use post-quantum signatures yet | 0–5 stage for 107 chains under published rules, signature scheme and NIST status, primary source for every value, free CSV/JSON under CC BY 4.0 |
+| [HyperTape](https://ivaneremeev00.github.io/hypertape/) | — | Hyperliquid smart-money radar & MCP | Tracking Hyperliquid whale positions, OI, funding & liquidation clusters | Free browser wallet & perp OI/funding scanner (no wallet connect or sign-up), zero-dep MIT Python CLI & 5-tool read-only MCP server (`github.com/ivanEremeev00/hypertape`), free Telegram channel (`@HyperTapeHL`) and EN/RU bot (`@HyperTapeHLBot`) with 24h Pro trial |
 
 
 ---
