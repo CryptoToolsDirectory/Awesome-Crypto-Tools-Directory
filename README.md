@@ -343,6 +343,7 @@ Cloud platforms that connect to exchange APIs and run automated strategies (grid
 | --- | --- | --- | --- |
 | [Darkbot](https://darkbot.io/) | Cloud bot | Grid, DCA, custom strategies | Visual strategy designer, backtesting, paper trading, 30+ exchanges |
 | [TV-Hub](https://www.tv-hub.org/) | Cloud bot | TradingView alert automation | Webhook execution of TradingView alerts, DCA and grid bots, Telegram signal execution, 7 exchanges, free demo accounts |
+| [SolHorizon](https://solhorizon.github.io/) | Windows desktop bot | Solana DEX scanning, RugCheck filtering & AI trading | Local non-custodial execution on PumpSwap, Raydium & Meteora via Jupiter; RugCheck authority/LP filter, Gemini AI scoring, Paper Mode, public-source security/swap core (`SolHorizon.Core`), free download |
 
 ---
 
