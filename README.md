@@ -344,6 +344,7 @@ Cloud platforms that connect to exchange APIs and run automated strategies (grid
 | --- | --- | --- | --- |
 | [Darkbot](https://darkbot.io/) | Cloud bot | Grid, DCA, custom strategies | Visual strategy designer, backtesting, paper trading, 30+ exchanges |
 | [TV-Hub](https://www.tv-hub.org/) | Cloud bot | TradingView alert automation | Webhook execution of TradingView alerts, DCA and grid bots, Telegram signal execution, 7 exchanges, free demo accounts |
+| [OpenGrid](https://opengrid.us) | Solana grid bot | Non-custodial Solana grid trading on Jupiter | Free Solana paper trading grid bots, hosted MCP server for AI agents, keys stay in the user's own AWS Policy Signer |
 
 ---
 
