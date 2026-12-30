@@ -443,7 +443,7 @@ Ship dApps faster with production RPC, IPFS, and indexing APIs—Alchemy, QuickN
 | [The Graph](https://cryptotoolsdirectory.com/tools/the-graph) | 9.4 /10  | Indexing protocol   | Subgraph / GraphQL queries  | Decentralized event indexing; params: subgraph schema, query fees, indexing status, network selection      |
 | [Guava Wallet Intelligence](https://www.guavaintel.com/api-reference) | 8.5 /10  | Security & risk API | Token/wallet risk scanning  | Honeypot detection, wallet risk scoring, 31-chain coverage, REST API + MCP server, free tier 10 req/day    |
 | [Siebly](https://siebly.io/) |  | Exchange API SDKs | Node.js / TypeScript apps on CEX and Hyperliquid APIs | MIT SDKs for Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX, Hyperliquid; REST + WebSocket clients, reconnects, TypeScript types; [docs](https://sieblyio.github.io/docs/) |
-| [faucets.dev](https://faucets.dev/) |  | Multi-chain Testnet Faucet | Testnet gas & bulk multi-wallet funding | No-signup free daily drips and instant bulk delivery across 9 testnets (Sepolia, Base, Arbitrum, Optimism, Hoodi, BSC, Polygon Amoy, Robinhood, Solana Devnet); batch-fund up to 1,000 wallets |
+| [faucets.dev](https://faucets.dev/) |  | Multi-chain Testnet Faucet | Testnet gas & bulk multi-wallet funding | No-signup free daily drips and instant bulk delivery across 10 testnets (Sepolia, Ink Sepolia, Base, Arbitrum, Optimism, Hoodi, BSC, Polygon Amoy, Robinhood, Solana Devnet); batch-fund up to 1,000 wallets |
 
 ---
 
