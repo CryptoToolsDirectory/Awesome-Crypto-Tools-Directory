@@ -376,6 +376,7 @@ Cycle signals, exchange flows, protocol revenue, and live market context—analy
 | [CoinOrbit](https://orbit.biyijia.com/en/bitcoin-fear-greed) |  | Sentiment history | Comparing BTC returns after a week of extreme fear or greed | Streak filters, sample counts, dated CSV and PNG exports |
 | [AutoCat](https://autocatsol.com/) | — | Solana AI analytics desk | Free whale, bundle and sniper analytics | 24+ free tools: whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, a strategy backtester, and a $10K paper trading arena; no wallet connect or sign-up |
 | [Post-Quantum Blockchains](https://balance0014.github.io/post-quantum-blockchains/) | — | Post-quantum readiness tracker | Checking whether a chain can use post-quantum signatures yet | 0–5 stage for 107 chains under published rules, signature scheme and NIST status, primary source for every value, free CSV/JSON under CC BY 4.0 |
+| [WickWhale](https://wickwhale.com/) |  | Market analytics | Seeing liquidations, whale trades, funding and order-book depth live | Market map, screener, liquidation and whale-trade views, funding and open interest, order-book depth, correlations, replay and alerts; 16 languages; public tools free without sign-up, paid plan for larger limits; keyless data API |
 
 
 ---
