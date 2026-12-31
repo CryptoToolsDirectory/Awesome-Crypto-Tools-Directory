@@ -79,6 +79,7 @@ Want a slot? [Submit your tool](https://cryptotoolsdirectory.com/) on the direct
 | [CoinTrackr](https://cryptotoolsdirectory.com/tools/cointrackr) | 9.1 | Portfolio Tracker | Free crypto portfolio tracker | open-source connectors, no ads, no sign-up, MetaMask and Binance Support  |
 | [K1VPN](https://cryptotoolsdirectory.com/tools/k1vpn) | 9.0 /10  | VPN | Privacy-conscious users who want VPN access with anonymous crypto signup and payments in Monero, Bitcoin, or Lightning. | WireGuard, OpenVPN, IKEv2 or VLESS, and try the service with a 48-hour free trial |
 | [MoneyMarket365](https://moneymarket365.com/) | 9.6 /10 | Live market analytics | Crypto + macro overview | Real-time crypto, equity, and commodity prices, AI-ranked news, and prediction markets |
+| [Сrouton digital](https://cryptotoolsdirectory.com/tools/routon-digital) | 9.5 /10 | Blockchain infrastructure | Institutional staking, nodes, and RPC | Non-custodial staking, validators, dedicated nodes, and RPC across 100+ networks |
 
 
 ---
