@@ -243,6 +243,7 @@ From first wallet to DeFi fluency—curated academies, docs, and roadmaps for be
 | [CoinGecko Learn](https://cryptotoolsdirectory.com/tools/coingecko-learn)       | 9.4 /10  | Academy       | Beginner              | Plain-English crypto guides tied to live market and coin context           |
 | [Bankless Academy](https://cryptotoolsdirectory.com/tools/bankless-academy)     | 9.3 /10  | Interactive   | Beginner–Intermediate | On-chain lessons, quests, and Ethereum/DeFi literacy tracks                |
 | [vibgg funding calculator](https://vibgg.com/en/funding-calculator/) | — | Funding calculator + guides | Intermediate | Input-based perpetual funding-cost arithmetic by position size, direction and holding time; current-rate and historical-average scenarios are estimates, not forecasts |
+| [Trade Cost Notes](https://trade-cost-notes.richsheep1024.chatgpt.site/round-trip-trading-fees.html) |  | Spot fee calculator + guide | Beginner | Calculate a break-even sell price with separate buy and sell fees, then check the arithmetic against a worked example. |
 
 ---
 
