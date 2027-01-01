@@ -115,6 +115,7 @@ Trade peer-to-peer from your own wallet—no middleman. These leading DEX platfo
 | [Uniswap](https://cryptotoolsdirectory.com/tools/uniswap-dex)     | 9.50 /10 | $1.4B        | $16.1B         | 6046        | ❌         | BNB Smart Chain, Ethereum, Polygon, Arbitrum, Base, Avalanche, Celo, Optimism, Monad, X Layer, Abstract |
 | [Raydium](https://cryptotoolsdirectory.com/tools/raydium-dex)     | 8.80 /10 | $252M        | $2.0B          | 1706        | ❌         | Solana                                                                                                  |
 | [Aerodrome](https://cryptotoolsdirectory.com/tools/aerodrome-dex)   | 8.70 /10 | $216M        | $540M          | 572         | ❌         | Base                                                                                                    |
+| [PRISMA DEX](https://prismadex.xyz)                            |          | -            | -              | 25          | ✅         | Arbitrum One — Zero-KYC 0.000% fee perpetuals (up to 169x), 0% fee grid bots, [SDK](https://github.com/collector32/prisma-dex-sdk) |
 | [Orca](https://cryptotoolsdirectory.com/tools/orca-dex)        | 8.70 /10 | $88M         | $517M          | 873         | ❌         | Solana                                                                                                  |
 
 ---
