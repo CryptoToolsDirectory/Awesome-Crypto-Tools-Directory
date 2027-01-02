@@ -347,6 +347,7 @@ Cloud platforms that connect to exchange APIs and run automated strategies (grid
 | --- | --- | --- | --- |
 | [Darkbot](https://darkbot.io/) | Cloud bot | Grid, DCA, custom strategies | Visual strategy designer, backtesting, paper trading, 30+ exchanges |
 | [TV-Hub](https://www.tv-hub.org/) | Cloud bot | TradingView alert automation | Webhook execution of TradingView alerts, DCA and grid bots, Telegram signal execution, 7 exchanges, free demo accounts |
+| [CryptoTrading-Desktop](https://github.com/KandyYe/CryptoTrading-Desktop) | Open-source desktop app | Local-first trading with grid/DCA bots | Free GPLv3 PySide6 app, candlestick charts, OKX/Binance/Bybit/Bitget order entry, grid/DCA and Hyperliquid copy-trading bots, trade review journal, API keys encrypted locally (no backend), testnet supported |
 
 ---
 
