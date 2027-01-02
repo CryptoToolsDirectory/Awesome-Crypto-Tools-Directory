@@ -229,6 +229,7 @@ Trade event outcomes—politics, sports, crypto prices, and macro—with on-chai
 | [Myriad Markets](https://cryptotoolsdirectory.com/tools/myriad-markets) | 8.9 /10  | Event market           | Sui / Abstract                | Media-native markets, points/rewards style engagement, crypto settlement       |
 | [Lucyd](https://lucyd.trade/)                                          |          | Event market           | Ethereum Sepolia (testnet)    | Bitcoin Up/Down markets 5m to daily on an onchain order book, free API and MCP |
 | [Dissonance.fi](https://dissonance.fi/)                                 |          | Signals & analytics    | Kalshi, Polymarket, Limitless | Cross-venue price-gap signals after fees and depth, free real-time Telegram alerts, API + WebSocket |
+| [PredSpread](https://diaphano.us/markets/)                              |          | Arbitrage & analytics  | Polymarket, Kalshi            | Live cross-venue spread terminal net of Kalshi taker fees, free @PredSpreadAlerts Telegram feed, JSON API + MCP |
 
 ---
 
