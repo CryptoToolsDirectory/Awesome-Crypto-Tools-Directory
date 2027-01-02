@@ -432,6 +432,7 @@ Mining OS, profitability calculators, and fleet tools for GPU/ASIC operators—c
 | [Hive OS](https://cryptotoolsdirectory.com/tools/hive-os)       | 9.6 /10  | Mining OS         | Multi-rig fleet management | Remote overclocking, pool failover, watchdog; params: power limit, core/mem OC, fan curve, hashrate |
 | [Minerstat](https://cryptotoolsdirectory.com/tools/minerstat)   | 9.4 /10  | Monitoring suite  | Profit switching + alerts  | Rig dashboards, profit switch, mining OS; params: kWh cost, pool fee %, temp alerts, uptime SLA     |
 | [WhatToMine](https://cryptotoolsdirectory.com/tools/whattomine) | 9.3 /10  | Profit calculator | Hardware ROI modeling      | Coin/algorithm profitability ranks; params: hashrate, power (W), electricity ($/kWh), pool fee %    |
+| [MinersPal](https://minerspal.com) |  | Monitoring app | Apple devices / home miners | iPhone, iPad, Mac, Apple Watch; 20+ mining pools; local Bitaxe and NerdAxe controls; freemium |
 
 ---
 
