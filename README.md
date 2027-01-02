@@ -420,6 +420,7 @@ Live prices, rankings, watchlists, and multi-wallet/exchange portfolios—track 
 | [CryptoTrueCost](https://cryptotruecost.com/) |  | Exchange-cost comparison | Finding the cheapest exchange to buy crypto in your country | Total cost per purchase (spread, trading, deposit and withdrawal fees) for 21 coins, refreshed daily from public order books; free, no signup; some exchange links are affiliate links, ranking unaffected |
 | [ChainHandbook Crypto Calculators](https://chainhandbook.com/tools/) | — | Free calculators | Quick what-if maths on prices, DCA, staking and mining | Live converter for 29 coins, profit/loss with fees and break-even price, DCA backtest on a year of daily prices, staking rewards, market-cap target check, Bitcoin mining profitability with live network hashrate; each tool shows its formula and data source; free, no signup |
 | [CryptoPlace Club](https://cryptoplace.club) | — | Free crypto toolkit | Live prices, token safety checks, whale alerts and news | Free crypto toolkit with live prices, a token safety scanner, whale alerts, crypto news and a Telegram bot; free, no sign-up |
+| [CoinPaprika](https://coinpaprika.com/) |  | Market data | Prices and market caps for 12,000+ coins | Coin and exchange rankings, trading pairs, price history, REST API and MCP server |
 
 ---
 
